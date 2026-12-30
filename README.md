@@ -2,6 +2,8 @@
 
 本專案用於定期將台灣雲端運算中心（TWCC）上 GPU 使用量通知到 Slack 頻道。
 
+[執行入口](main.py) · [套件清單](requirment.txt)
+
 ## 前置準備
 
 1. 取得 TWCC API Key：請參考 [TWCC 文件：如何取得 API Key](https://docs.twcc.ai/docs/user-guides/twcc/general/api-keys/)。
